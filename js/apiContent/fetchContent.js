@@ -1,4 +1,4 @@
-const API_BASE_URL = 'https://prototype.stokk.org/wp-json/wp/v2';
+const API_BASE_URL = "https://stokk-wp.stokk.org/wp-json/wp/v2";
 async function fetchContent(url) {
     try {
         const response = await fetch(url);
