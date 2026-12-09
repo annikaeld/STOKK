@@ -1,32 +1,128 @@
-## Project Exam 1 - STOKK
+# STOKK – Stord Tinde- og Klatreklubb
 
-![image](pictures/stokk-screenshot.png)
+![STOKK homepage](pictures/stokk-screenshot.png)
 
-Putting into practice the skills learned over my first year of studies, creating a blog site.
+A website for Stord Tinde- og Klatreklubb, a local climbing club in Stord, Norway.
 
-## Description
+The project started as my first-year Project Exam at Noroff, where the assignment was to build a blog using content from a headless CMS. I chose to create a website for my local climbing club, giving the project a real purpose beyond the assignment.
 
-Prototype for a new site for my local climbing club, using WordPress for content creation, and a "headless CMS" for the website itself. The newest blog posts that are created in WordPress are shown in the carousel on the home page, and on the 'Latest news' page. The contents of specific pages created in WordPress are fetched and shown on the site.
+The website has since been developed further, with improvements to navigation, responsive design, accessibility and content presentation.
+
+## About the Project
+
+STOKK is a multi-page website built with HTML, CSS and JavaScript, using WordPress as a headless CMS.
+
+Content is created and managed in WordPress and retrieved through the WordPress REST API. This allows the club to update information without modifying the frontend code.
+
+The website includes:
+
+- Information about the club and its climbing facilities
+- Opening hours, prices and equipment rental
+- News and updates from WordPress
+- A homepage carousel displaying recent posts
+- Sponsor information
+- Contact information and a contact form
 
 ## Built With
 
-- HTML
-- CSS
-- JavaScript
-- [WordPress](https://wordpress.org/)
+- HTML5
+- CSS3
+- JavaScript (ES modules)
+- WordPress REST API
+- Git and GitHub
+
+## Improvements – December 2026
+
+After completing my frontend studies, I revisited STOKK to improve the user experience and make the code easier to maintain.
+
+### Navigation
+
+The original navigation used a large header and a separate horizontal row for submenus.
+
+I redesigned the navigation to provide:
+
+- A more compact and modern header
+- Dropdown menus on desktop
+- A responsive mobile menu
+- Clearer active-page indicators
+- Improved keyboard interaction, including Escape to close menus
+- Better separation of HTML structure, styling and JavaScript behaviour
+
+Navigation styles were moved into a dedicated `navigation.css` file.
+
+### Responsive Layout and Content
+
+I reviewed how the website presents information across different screen sizes.
+
+Improvements include:
+
+- Reduced hero image height on the homepage
+- Better image sizing on content pages
+- More useful information visible without scrolling
+- A responsive sponsor logo grid
+- Improved spacing and alignment on mobile devices
+
+The goal was to make important information easier to find, particularly for visitors looking for opening hours, directions and prices.
+
+### Footer
+
+The footer was redesigned to create a more balanced layout on both desktop and mobile.
+
+Social media icons were reduced in size and placed horizontally, while the mobile footer now follows a clearer visual hierarchy.
+
+Footer styles were moved into a dedicated `footer.css` file.
+
+### Code Structure and Maintainability
+
+During the redesign, I also cleaned up the existing CSS and separated navigation and footer styling from the general stylesheet.
+
+This reduces the risk of unintended styling conflicts and makes future changes easier to manage.
+
+## Before and After
+
+Screenshots documenting the visual improvements are available in:
+
+- [`Before`](docs/before-after/before/)
+- [`After`](docs/before-after/after/)
+
+These show changes to the homepage, navigation, sponsor presentation and footer across desktop and mobile layouts.
 
 ## Getting Started
 
-### Installing
+### Requirements
 
-The website needs two hosted components, one for the html/css, and one for WordPress.
-Also, CORS needs to be enabled on the WordPress site.
+The website requires:
 
-### Running
+- A web server for the HTML, CSS and JavaScript frontend
+- A WordPress installation providing content through the REST API
+- Appropriate CORS configuration for communication between the frontend and WordPress
 
-The site is hosted on https://stokk.org/
-The content is on a WordPress site, and is fetched via API.
+### Running Locally
 
-## Contributing/Contact
+Clone the repository:
 
-The project page is on https://github.com/annikaeld/project-exam-1-annikaeld. Raise an [issue](https://github.com/annikaeld/project-exam-1-annikaeld/issues) on the project page if you have any feedback.
+```bash
+git clone https://github.com/annikaeld/STOKK.git
+```
+
+Open the project in VS Code and run it using a local development server, such as Live Server.
+
+The website fetches its content from a hosted WordPress installation, so an internet connection is required.
+
+## Live Website
+
+[stokk.org](https://stokk.org/)
+
+The live website is hosted separately from GitHub. Changes to the repository are not automatically deployed.
+
+## Project Reflection
+
+Working on STOKK has given me experience with a project that continues beyond its original academic requirements.
+
+Revisiting the website also gave me an opportunity to evaluate earlier technical and design decisions with the knowledge I have gained throughout my frontend studies.
+
+The improvements focused not only on visual design, but also on usability, accessibility and maintainability.
+
+## Repository
+
+[STOKK on GitHub](https://github.com/annikaeld/STOKK)
